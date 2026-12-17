@@ -35,4 +35,4 @@ with torch.inference_mode():
 metrics = evaluate_kaist(student, scenes, mask)
 ```
 
-Pass `scenes` as an iterable of `(name, cube)` pairs, where each normalized cube has shape `[28, H, W]` or `[1, 28, H, W]`. The evaluator synthesizes the CASSI measurement with a dispersion step of 2 and uses zero-based channels `(22, 14, 5)` for RGB. The protocol uses raw KAIST metrics each epoch for checkpoint selection (**KAIST-selected**).
+Pass `scenes` as an iterable of `(name, cube)` pairs, where each normalized cube has shape `[28, H, W]` or `[1, 28, H, W]`. The evaluator synthesizes the CASSI measurement with a dispersion step of 2 and uses zero-based channels `(22, 14, 5)` for RGB. The protocol uses raw KAIST metrics each epoch for checkpoint selection.
